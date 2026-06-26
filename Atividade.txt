@@ -1,0 +1,31 @@
+Trabalho Prático: Replicação de Algoritmos de Computação Inteligente
+
+Este documento detalha as diretrizes para o trabalho prático de “replicação” dos algoritmos
+apresentados nos artigos científicos. O objetivo é a aplicação de algoritmos de inteligência
+computacional em problemas reais, conforme apresentado nos artigos do dia 29/05.
+--------------------------------------------------------------------------------
+Instruções:
+1. Formação de Grupos: A turma deve se organizar em grupos (os grupos já
+formados!!), e cada grupo deve escolher apenas uma das três opções de replicação
+descritas abaixo.
+2. Objetivo da Replicação: O grupo deve replicar o problema proposto no artigo
+(função objetivo (fitness), restrições, ...), podendo, contudo, propor algoritmos
+diferentes do original para tentar otimizar os resultados encontrados na literatura.
+3. Entrega e Apresentação: Os grupos devem preparar uma apresentação técnica
+mostrando o código desenvolvido, a metodologia de extração/uso dos dados e a
+comparação dos resultados obtidos com os dados do artigo original.
+4. Cronograma de Apresentações:
+a. Metade da turma: Apresentação no dia 19/06.
+b. Outra metade da turma: Apresentação no dia 26/06.
+--------------------------------------------------------------------------------
+Opções de Replicação:
+Opção 1: Predição de Mortalidade na Doença de Chagas
+Título: Uma Nova Abordagem Baseada em PSO e Naive Bayes para Análise de Base
+de Dados Desbalanceada de Doença de Chagas
+Opção 2: Otimização de Roteiros Turísticos (Rio de Janeiro)
+Título: Otimização Multiobjetivo para Planejamento de Rotas Turísticas: Um Dia no
+Rio de Janeiro
+Opção 3: Planejamento de Trajetória de Braço Robótico
+Título: ALGORITMO GENÉTICO E OTIMIZAÇÃO POR ENXAME DE PARTÍCULAS
+APLICADOS AO PLANEJAMENTO DE TRAJETÓRIA DE UM MANIPULADOR
+ROBÓTICO
